@@ -1,0 +1,6 @@
+{
+  "name": "Audiobook Video Maker",
+  "description": "Fast audiobook video creator using stream copying and muxing with premade clips, Edge TTS narration, and automatic loop trimming.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
